@@ -1,3 +1,9 @@
+Confirm you have `make` installed:
+
+```
+$ make
+```
+
 Install `pyenv` to install Pythons:
 
 ```
