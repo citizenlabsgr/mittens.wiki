@@ -36,7 +36,7 @@ Install Node:
 ```
 $ nodenv install 8.0.0
 $ nodenv global 8.0.0
-$ nodenv --version
+$ node --version
 ```
 
 Install Yarn:
