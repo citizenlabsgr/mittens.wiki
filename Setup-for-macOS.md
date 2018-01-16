@@ -1,5 +1,13 @@
 ```
 $ brew install pyenv
+```
+
+```
+eval "$(pyenv init -)"
+eval "$(nodenv init -)"
+```
+
+```
 $ pyenv install 3.6.3
 ```
 
