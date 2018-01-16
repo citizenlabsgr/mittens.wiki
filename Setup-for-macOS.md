@@ -29,6 +29,7 @@ Install `pipenv`:
 
 ```
 $ pip install pipenv
+$ pipenv --version
 ```
 
 Install Node:
@@ -43,6 +44,7 @@ Install Yarn:
 
 ```
 $ npm install -y yarn
+$ yarn --version
 ```
 
 Install PosgreSQL:
