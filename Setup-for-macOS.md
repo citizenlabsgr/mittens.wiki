@@ -8,7 +8,6 @@ Install `nodenv` to install Nodes:
 
 ```
 $ brew install nodenv
-$ nodenv install 8.0.0
 ```
 
 Add the following lines to your shell profile:
@@ -22,11 +21,32 @@ Install Python:
 
 ```
 $ pyenv install 3.6.3
+$ pyenv global 3.6.3
+$ python --version
+```
+
+Install `pipenv`:
+
+```
+$ pip install pipenv
 ```
 
 Install Node:
 
 ```
 $ nodenv install 8.0.0
+$ nodenv global 8.0.0
+$ nodenv --version
 ```
 
+Install Yarn:
+
+```
+$ npm install -y yarn
+```
+
+Install PosgreSQL:
+
+```
+$ brew install postgresql
+```
