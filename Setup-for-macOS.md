@@ -1,7 +1,7 @@
 Confirm you have `make` installed:
 
 ```
-$ make
+$ make -v
 ```
 
 Install `pyenv` to install Pythons:
@@ -16,7 +16,7 @@ Install `nodenv` to install Nodes:
 $ brew install nodenv
 ```
 
-Add the following lines to your shell profile:
+Add the following lines to your shell profile (likely `.bashrc` or `.zsrch` in your home directory):
 
 ```
 eval "$(pyenv init -)"
