@@ -1,7 +1,3 @@
-## Setup for Windows 10
-
-This section will get you up and running for testing the voter engagement app.  We assume you have created an account on GitHub and also Slack for collaboration purposes but have nothing else installed.
-
 ### Basic Development and Collaboration Tools
 
 #### Git for Windows
