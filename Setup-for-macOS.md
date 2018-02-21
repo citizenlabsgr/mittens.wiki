@@ -49,7 +49,7 @@ $ node --version
 Install Yarn:
 
 ```
-$ npm install -y yarn
+$ npm install -g yarn
 $ yarn --version
 ```
 
