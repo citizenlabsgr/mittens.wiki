@@ -34,7 +34,7 @@ $ python --version
 Install `pipenv`:
 
 ```
-$ pip install pipenv
+$ brew install pipenv
 $ pipenv --version
 ```
 
@@ -57,4 +57,5 @@ Install PosgreSQL:
 
 ```
 $ brew install postgresql
+$ brew services start postgresql
 ```
