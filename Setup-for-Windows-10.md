@@ -90,11 +90,11 @@ If pip is an unknown command, close all Git Bash windows and try again.  If the 
 
 https://sourceforge.net/projects/ezwinports/files/
 
-The easiest method of "installing" Make for Windows is to resort to a bit of dangerous hackery.
+The easiest method of "installing" Make for Windows is to resort to a bit of "dangerous hackery".
 
 1) Close any current instance of Git Bash.
 
-2) Download the make-4.1-2-without-guile-w32-bin.zip file from the SourceForge link above and extract the contents to an empty temporary folder.
+2) Download the **make-4.1-2-without-guile-w32-bin.zip** file from the SourceForge link above, the file itself is located in this list and extract the contents to an empty temporary folder.
 
 3) Go to the [System Drive] > Program Files x86 > Git > mingw32 folder.  Create a new folder called "backup" and copy (not move) all other folders into the backup directory.
 
