@@ -34,9 +34,9 @@ This project specifically uses Python v3.6.3.  Using any other version will resu
 
 ### Download the GitHub Repository
 
-For beginners, this is most easily accomplished by visiting the app repo page (https://github.com/citizenlabsgr/voter-engagement), clicking the green "Clone or Download" button, and selecting "Open in Desktop".  This will allow GitHub for Desktop to launch.  Recommended local work folder is as follows (and will be used throughout the duration of these instructions):
+For beginners, this is most easily accomplished by visiting the app repo page (https://github.com/citizenlabsgr/mittens), clicking the green "Clone or Download" button, and selecting "Open in Desktop".  This will allow GitHub for Desktop to launch.  Recommended local work folder is as follows (and will be used throughout the duration of these instructions):
 
-[System Drive] > Users > [Your Windows Profile Name] > citizen-labs
+[System Drive] > Users > [Your Windows Profile Name] > citizenlabs
 
 Click "Clone" to download the repo and initialize in Git.  Close GitHub for Desktop when complete.
 
@@ -75,7 +75,7 @@ Click OK when complete.
 Launch Git Bash.  Access the Voter Engagement repo per the recommended settings above:
 
 ```sh
-$ cd citizen-labs/voter-engagement
+$ cd citizenlabs/mittens
 ```
 
 Install pipenv:
@@ -107,7 +107,7 @@ Check to see if the above operation was successful:
 Launch Git Bash.  Access the voter engagement folder:
 
 ```sh
-$ cd citizen-labs/voter-engagement
+$ cd citizenlabs/mittens
 ```
 
 Then...
@@ -133,7 +133,7 @@ Both should return a version number.  If not, it is possible that an error occur
 Launch Git Bash and go to the app web client directory:
 
 ```sh
-$ cd citizen-labs/voter-engagement/web_client
+$ cd citizenlabs/mittens/web_client
 ```
 
 Create a build folder:
@@ -187,7 +187,7 @@ export PYTHONUNBUFFERED=true
 
 You'll also need to update the default database settings for the project.  Open the following file in a text editor:
 
-citizens-labs > voter-engagement > api > config > settings > local.py
+citizenlabs > mittens > api > config > settings > local.py
 
 You will see a section with database settings:
 
